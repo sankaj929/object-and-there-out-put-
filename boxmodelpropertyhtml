@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+    <head>
+     <h1>top 3 games in india </h1>
+     <title>games</title>
+     <style>
+        body{
+            background-color:rgb(200, 250, 0);
+     </style>
+      <style>
+    
+     
+    p {
+      color: blue;
+    }
+    h1 {
+      color: red;
+    }
+
+</style>
+<style>
+    table{
+        color: aliceblue;
+    }
+</style>
+
+
+    </head>
+    
+    
+    <body>
+        <table border="40">
+           <tr>
+            <th> <h1> name </h1> </th>
+            <th> <h1>ranking </h1></th>
+           </tr>
+           <tr>
+            <td> <h2><i>BGMI</i> </h2> </td>
+            <td> <h2><b>no 1</b> </h2> 
+            </td>
+           </tr>
+            <tr>
+            <td> <h2><i>free fire</i> </h2> </td>
+            <td> <h2><b>no 2</b> </h2> 
+            </td>
+           </tr>
+            <tr>
+            <td> <h2><i>call of duty  </i> </h2> </td>
+            <td> <h2><b>no 3</b> </td> 
+            </td>
+           </tr>
+        </table>
+
+    <P>
+        <u> <h1>BGMI</h1></u>
+      <h3>  BGMI is a popular battle royale game in India, offering intense multiplayer action, realistic graphics, and thrilling survival challenges.</h3>
+    </p>
+        
+<i>
+    <U><h1>free fire</h1></U>
+   <h3> free Fire is a fast-paced battle royale game where players parachute onto an island, scavenge for weapons, and fight to survive. It’s known for short matches, unique characters, and intense gameplay that keeps mobile gamers hooked across India.</h3>
+</i>
+<u><h1>call of duty</h1></u>
+<del>Call of Duty is a legendary first-person shooter game series known for its intense combat, realistic graphics, and gripping storylines. In India, Call of Duty: Mobile
+</del>
+</body>
+</html>
